@@ -10,7 +10,7 @@ Add the following line to your app level build.gradle file<br>
  
 
 To user this library,
-create an object of CustomAlert class,and pass appropriate parameters
+create an object of CustomAlert class, and pass appropriate parameters
 
 Eg: 
 
