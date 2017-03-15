@@ -1,4 +1,4 @@
-# Welcome to the Custom_Alert wiki!
+
 
 I created this library as an experiment.
 
@@ -14,5 +14,5 @@ create an object of CustomAlert class,and pass appropriate parameters
 
 Eg: 
 
-    CustomAlert customAlert=new CustomAlert(Activity.this,"Your alert Title","Your alert message","Your alert button text");
+    CustomAlert customAlert=new CustomAlert(Activity.this,"Your alert Title","Your alert message","button text");
     customAlert.show();
