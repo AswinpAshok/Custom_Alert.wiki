@@ -17,4 +17,6 @@ Eg:
     CustomAlert customAlert=new CustomAlert(Activity.this,"Your alert Title","Your alert message","button text");
     customAlert.show();
 
+## ScreenShot
+
 ![img](https://image.ibb.co/ipDoLa/Screen.png)
